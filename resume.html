@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Resume</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1 class="page-title">My Resume</h1>
+
+    <h2>Personal Profile</h2><br>
+    <p><b>Name:</b> Nagamma A Mugali</p><br>
+    <p><b>Email:</b> nagammaashokmugali@gmail.com</p><br>
+    <p><b>Phone:</b> 9035191219</p><br>
+    <p><b>Address:</b> Hubli, Karnataka</p><br>
+
+    <h2>Career Objective</h2>
+    <p>
+        To obtain a challenging position where I can
+        improve my technical knowledge and skills
+        and contribute to organizational growth.
+    </p>
+
+    <h2>Educational Qualifications</h2>
+    <table>
+        <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Board / University</th>
+            <th>Year</th>
+            <th>Percentage / CGPA</th>
+        </tr>
+        <tr>
+            <td>BE (Computer Science and Engineering)</td>
+            <td>AGM Rural of Engineering and Technology, Varur </td>
+            <td>Visvesvaraya Technological University (VTU), Belagavi</td>
+            <td>2026</td>
+            <td>77%</td>
+        </tr>
+        <tr>
+            <td>Diploma (Computer Science)</td>
+            <td>Government Polytechnic for Women, Hubli</td>
+            <td>Department of Technical Education, Karnataka</td>
+            <td>2025</td>
+            <td>81%</td>
+        </tr>
+        <tr>
+            <td>SSLC</td>
+            <td>Navanagar Rotary English Medium School Navanagar, Hubli</td>
+            <td>Karnataka Secondary Education Examination Board</td>
+            <td>2022</td>
+            <td>57%</td>
+        </tr>
+    </table>
+
+    <h2>Technical Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>jQuery</li>
+        <li>PHP</li>
+        <li>MYSQL</li>
+        <li>OOP in Java</li>
+        <li>Cloud Computing</li>
+    </ul>
+
+    <h2>Projects</h2>
+    
+    <h3>1. Personal Portfolio Website</h3>
+
+<p>Developed a responsive portfolio website using HTML5, CSS3, Bootstrap, and JavaScript to showcase academic details, technical skills, projects, and resume.</p>
+<br>
+<h3>2. Hackathon Participation</h3>
+
+<p>Participated in 6 hackathons and collaborated with teams to develop full-stack applications using web technologies, database management, and programming concepts.</p>
+<br>
+<h3>3. Full-Stack Development Internship</h3>
+
+<p>Completed a Full-Stack Development Internship with AWS Cloud exposure, gaining practical knowledge of frontend, backend, database integration, and cloud deployment.</p>
+<br>
+<h3>4. Academic Project Development</h3>
+<p>Developed projects using Java, JavaScript, DBMS, and Web Technologies, applying programming, database design, and application development concepts.</p>
+<br>
+<h3>Technical Skills</h3>
+
+<p><b>Frontend:</b> HTML5, CSS3, Bootstrap, JavaScript</p>
+
+<p><b>Backend:</b> PHP, Node.js</p>
+
+<p><b>Databases:</b> MySQL, MongoDB</p>
+
+<p><b>Development Environment:</b> XAMPP Server</p>
+
+<p><b>Cloud Technology:</b> AWS</p>
+
+    <h2>Declaration</h2>
+    <p>
+        
+I hereby that the information provided in this resume, including my academic qualifications, technical skills, project experience, and professional details, is accurate and complete to the best of my knowledge.
+<br><br>
+<b>Place:</b> Hubli, Place
+<br><br>
+<b>Date:</b> ____________
+<br><br>
+<b>Name:</b> Nagamma A Mugali
+
+    </p>
+
+    <div class="print-btn-container">
+        <button class="btn btn-primary" onclick="printResume()">Print Resume</button>
+        <p id="print-message" class="print-message">Resume printed successfully!</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Nagamma Mugali. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function printResume() {
+        var msg = document.getElementById("print-message");
+        msg.style.display = "none";
+        window.print();
+    }
+
+    window.addEventListener("afterprint", function () {
+        var msg = document.getElementById("print-message");
+        msg.style.display = "block";
+    });
+</script>
+
+</body>
+</html>
