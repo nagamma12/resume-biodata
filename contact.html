@@ -6,6 +6,9 @@
     <meta charset="UTF-8">
     <title>Contact Me</title>
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 </head>
 <body>
 
@@ -20,14 +23,45 @@
 </header>
 
 <div class="container">
-    <h1 class="page-title">Contact Me</h1><br>
-   
+
+    <h1 class="page-title">Contact Me</h1>
 
     <p><strong>Name:</strong> Nagamma A Mugali</p><br>
     <p><strong>Email:</strong> nagammaashokmugali@gmail.com</p><br>
     <p><strong>Phone:</strong> 9035191219</p><br>
     <p><strong>Address:</strong> Hubli, Karnataka</p><br>
-    <p><b>GitHub:</b> <a href="https://github.com/nagamma12/resume-biodata" target="_blank">GitHub Profile</a></p> 
+
+    <p><b>GitHub:</b>
+        <a href="https://github.com/nagamma12/resume-biodata"
+           target="_blank">GitHub Profile</a>
+    </p>
+
+    <hr>
+
+    <h2>Send Me a Message</h2>
+
+    <form id="contactForm">
+
+        <label>Name:</label><br>
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" id="email" placeholder="Enter your email" required>
+        <br><br>
+
+        <label>Message:</label><br>
+        <textarea id="message" placeholder="Enter your message" required></textarea>
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <p id="successMessage" style="color: green; display: none;">
+        Message Submitted Successfully!
+        Thank you for contacting me.
+    </p>
 
 </div>
 
@@ -35,6 +69,23 @@
     <p>Thank You for Visiting!</p>
 </footer>
 
+<script>
+$(document).ready(function() {
+
+    $("#contactForm").submit(function(event) {
+
+        event.preventDefault();
+
+        $("#successMessage").fadeIn();
+
+        $("#contactForm")[0].reset();
+
+    });
+
+});
+</script>
+
 </body>
 </html>
+
 
